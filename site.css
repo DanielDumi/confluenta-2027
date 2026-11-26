@@ -298,7 +298,7 @@ img { display: block; }
 .hero .crowd { translate: calc(var(--mx) * 22px) calc(var(--my) * 10px); }
 .hero__title { translate: calc(var(--mx) * 4px) calc(var(--my) * 3px); }
 
-.hero__line { display: block; overflow: clip; padding-bottom: 0.08em; }
+.hero__line { display: block; overflow: clip; padding-top: 0.24em; margin-top: -0.24em; padding-bottom: 0.08em; }
 .hero__line > span { display: block; transform: translateY(105%); transition: transform 1100ms var(--ease-long); }
 .is-loaded .hero__line > span { transform: none; }
 .is-loaded .hero__line--r > span { transition-delay: 180ms; }
@@ -326,7 +326,7 @@ img { display: block; }
 .houselights { position: absolute; inset: 0; background: rgb(7 11 28 / 0.72); opacity: clamp(0, calc(1 - (var(--sc-p, 0) - 0.45) * 2.4), 1); pointer-events: none; }
 
 /* --- words that rise ----------------------------------------------- */
-[data-words] .w { display: inline-block; overflow: clip; vertical-align: top; padding-bottom: 0.08em; }
+[data-words] .w { display: inline-block; overflow: clip; vertical-align: top; padding-top: 0.24em; margin-top: -0.24em; padding-bottom: 0.08em; }
 [data-words] .w > span { display: inline-block; transform: translateY(110%); transition: transform 900ms var(--ease-long); transition-delay: calc(var(--wi) * 45ms); }
 [data-words].is-in .w > span { transform: none; }
 

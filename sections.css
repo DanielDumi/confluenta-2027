@@ -19,7 +19,7 @@
 .ripple__img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; pointer-events: none; }
 .ripple__shade { position: absolute; inset: auto 0 0 0; height: 52%; background: linear-gradient(to top, rgb(7 11 28 / 0.88), rgb(7 11 28 / 0)); pointer-events: none; z-index: 3; }
 .ripple__text { position: absolute; z-index: 4; left: 24px; right: 176px; bottom: 56px; pointer-events: none; }
-.ripple__line { display: block; overflow: hidden; padding-bottom: 0.08em; }
+.ripple__line { display: block; overflow: hidden; padding-top: 0.24em; margin-top: -0.24em; padding-bottom: 0.08em; }
 .ripple__line > span { display: block; animation: ripple-rise 900ms var(--ease-long) both; }
 .ripple__title { font: 400 clamp(1.8rem, 1.2rem + 1.6vw, 2.8rem)/1.04 var(--sc-font-display); letter-spacing: -0.01em; }
 .ripple__cap { margin-top: 8px; font-size: 15px; line-height: 1.4; color: var(--sc-ink-soft); max-width: 40ch; }
