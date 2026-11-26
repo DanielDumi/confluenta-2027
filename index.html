@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Confluență Summit 2027 · Conferință de trading în București</title>
+<meta name="description" content="O zi cu traderi, manageri de fond și fondatori, în aceeași sală. Confluență Summit 2027, București. Data și locația se anunță curând.">
+<meta name="theme-color" content="#070B1C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23070B1C%27/%3E%3Cpath d=%27M8 6c0 7.5 8 7.5 8 13M24 6c0 7.5-8 7.5-8 13%27 fill=%27none%27 stroke=%27%23E2C27A%27 stroke-width=%272.6%27 stroke-linecap=%27round%27/%3E%3Crect x=%2713.5%27 y=%2719%27 width=%275%27 height=%277.5%27 rx=%271.2%27 fill=%27%23E2C27A%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/screen-trader.webp">
+<link rel="preload" as="image" href="assets/room-stage.webp">
+<link rel="stylesheet" href="scrollcraft.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="sections.css">
+<link rel="stylesheet" href="cart.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo-mark" viewBox="0 0 32 32">
+    <path d="M7 5c0 8 9 8 9 14M25 5c0 8-9 8-9 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="13.5" y="19" width="5" height="8" rx="1.2" fill="currentColor"/>
+    <path d="M16 27v2.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#bilete">Sari la bilete</a>
+
+<!-- The divider is the chrome: wordmark on top, the two sides named, one action at the foot -->
+<div class="divider" aria-hidden="false">
+  <span class="divider__line" aria-hidden="true"><span class="divider__fill"></span></span>
+  <div class="divider__top">
+    <a class="divider__mark" href="#top" aria-label="Confluență Summit 2027, începutul paginii"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo-mark"/></svg>Confluență <span>2027</span></a>
+    <button type="button" class="cartbtn" data-cart-open aria-label="Coșul tău, 0 bilete"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg><span class="cartbtn__n" data-cart-count>0</span></button>
+  </div>
+  <span class="divider__side divider__side--l" aria-hidden="true">Ecran</span>
+  <span class="divider__side divider__side--r" aria-hidden="true">Sală</span>
+  <a class="divider__cta" href="#bilete">Rezervă-ți locul</a>
+</div>
+
+<div class="mbar"><a class="mbar__mark" href="#top"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo-mark"/></svg>Confluență</a><div class="mbar__end"><button type="button" class="cartbtn" data-cart-open aria-label="Coșul tău, 0 bilete"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg><span class="cartbtn__n" data-cart-count>0</span></button><a class="btn btn--primary" href="#bilete">Rezervă-ți locul</a></div></div>
+
+<main id="top">
+
+  <!-- 1 · RECOGNITION · parallax hero, 50/50 -->
+  <section class="hero" data-sc-act="flow" aria-labelledby="hero-title">
+    <div class="hero__half hero__half--screen">
+      <img class="plane plane--back" data-sc-parallax="-1.2" src="assets/screen-trader.webp" width="2000" height="1116"
+           alt="Un trader singur la birou, în fața a trei monitoare, cu Bucureștiul luminat în spate">
+      <div class="scrim-top" aria-hidden="true"></div>
+      <figure class="terminal plane--front" data-sc-parallax="0.9" aria-hidden="true">
+        <div class="terminal__head"><span>US500 · 1H</span><span class="terminal__px">5.842,30</span></div>
+        <svg viewBox="0 0 240 72" class="terminal__chart">
+          <g class="c-dn"><rect x="6" y="22" width="8" height="18"/><line x1="10" y1="16" x2="10" y2="46"/></g>
+          <g class="c-up"><rect x="22" y="28" width="8" height="16"/><line x1="26" y1="22" x2="26" y2="50"/></g>
+          <g class="c-dn"><rect x="38" y="30" width="8" height="20"/><line x1="42" y1="24" x2="42" y2="56"/></g>
+          <g class="c-dn"><rect x="54" y="40" width="8" height="14"/><line x1="58" y1="34" x2="58" y2="60"/></g>
+          <g class="c-up"><rect x="70" y="34" width="8" height="18"/><line x1="74" y1="28" x2="74" y2="58"/></g>
+          <g class="c-up"><rect x="86" y="26" width="8" height="12"/><line x1="90" y1="20" x2="90" y2="42"/></g>
+          <g class="c-dn"><rect x="102" y="28" width="8" height="22"/><line x1="106" y1="20" x2="106" y2="56"/></g>
+          <g class="c-up"><rect x="118" y="30" width="8" height="16"/><line x1="122" y1="24" x2="122" y2="52"/></g>
+          <g class="c-dn"><rect x="134" y="32" width="8" height="20"/><line x1="138" y1="26" x2="138" y2="58"/></g>
+          <g class="c-up"><rect x="150" y="24" width="8" height="22"/><line x1="154" y1="16" x2="154" y2="50"/></g>
+          <g class="c-dn"><rect x="166" y="26" width="8" height="12"/><line x1="170" y1="20" x2="170" y2="44"/></g>
+          <g class="c-up"><rect x="182" y="18" width="8" height="18"/><line x1="186" y1="12" x2="186" y2="40"/></g>
+          <g class="c-dn"><rect x="198" y="20" width="8" height="24"/><line x1="202" y1="14" x2="202" y2="50"/></g>
+          <g class="c-up"><rect x="214" y="16" width="8" height="20"/><line x1="218" y1="8" x2="218" y2="40"/></g>
+        </svg>
+        <div class="terminal__foot">3 semnale noi · 2 se contrazic</div>
+      </figure>
+    </div>
+
+    <div class="hero__half hero__half--room">
+      <img class="plane plane--back" data-sc-parallax="-1.2" src="assets/room-stage.webp" width="2000" height="1116"
+           alt="O sală de conferință plină, cu un speaker pe scenă în fața unui ecran uriaș">
+      <div class="scrim-top" aria-hidden="true"></div>
+      <img class="plane crowd" data-sc-parallax="1.1" src="assets/room-crowd-front.webp" width="2752" height="431" alt="">
+    </div>
+
+    <h1 class="hero__title" id="hero-title">
+      <span class="hero__line hero__line--l">Trading-ul se face pe ecran</span>
+      <span class="hero__line hero__line--r">Se învață în sală</span>
+    </h1>
+
+    <div class="hero__copy hero__copy--l">
+      <p class="lede">O zi cu traderi, manageri de fond și fondatori care tranzacționează în fiecare zi. În sală, la București, sau online.</p>
+      <p class="meta">Confluență Summit 2027 · București · data se anunță</p>
+    </div>
+    <div class="hero__copy hero__copy--r">
+      <div class="actions">
+        <a class="btn btn--primary" href="#bilete">Rezervă-ți locul</a>
+        <a class="btn btn--quiet" href="#ziua">Vezi programul</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · TENSION · pin, the screen side takes over, then the room answers -->
+  <section class="alone" data-sc-act="pin" data-sc-span="2.6" data-split="0 50, 0.62 66, 0.96 50" aria-label="Singur în fața ecranului">
+    <div data-sc-stage class="duo">
+      <div class="duo__layer duo__layer--screen">
+        <img src="assets/screen-trader.webp" alt="" class="duo__img duo__img--zoom">
+        <div class="duo__dim" aria-hidden="true"></div>
+        <svg class="noise" viewBox="0 0 800 600" preserveAspectRatio="none" aria-hidden="true">
+          <polyline pathLength="1" style="--d:0" points="0,320 40,300 80,340 120,250 160,290 200,210 240,330 280,280 320,360 360,240 400,300 440,190 480,310 520,260 560,380 600,220 640,300 680,170 720,330 760,260 800,300"/>
+          <polyline pathLength="1" style="--d:.12" points="0,380 40,420 80,360 120,440 160,350 200,410 240,330 280,450 320,370 360,430 400,340 440,460 480,380 520,420 560,320 600,440 640,360 680,470 720,350 760,430 800,390"/>
+          <polyline pathLength="1" style="--d:.24" points="0,220 40,260 80,180 120,240 160,160 200,280 240,200 280,250 320,150 360,270 400,190 440,240 480,140 520,280 560,200 600,260 640,130 680,250 720,190 760,290 800,210"/>
+        </svg>
+      </div>
+      <div class="duo__layer duo__layer--room">
+        <img src="assets/room-empty.webp" alt="Aceeași sală de conferință, goală, cu scaunele încă libere" class="duo__img">
+        <div class="duo__dim duo__dim--soft" aria-hidden="true"></div>
+        <div class="houselights" aria-hidden="true"></div>
+      </div>
+
+      <div class="duo__copy duo__copy--screen">
+        <ol class="alerts" aria-label="Notificări pe ecran, exemplu">
+          <li data-sc-cue="0.04 0.98 0.08 0.1"><i class="dot dot--dn"></i>EUR/USD · −0,8% în 12 minute</li>
+          <li data-sc-cue="0.12 0.98 0.08 0.1"><i class="dot dot--dn"></i>Stop-loss atins · DAX</li>
+          <li data-sc-cue="0.2 0.98 0.08 0.1"><i class="dot"></i>Grupul de semnale · 214 mesaje noi</li>
+          <li data-sc-cue="0.28 0.98 0.08 0.1"><i class="dot dot--up"></i>Semnal · cumpără US500</li>
+          <li data-sc-cue="0.36 0.98 0.08 0.1"><i class="dot dot--dn"></i>Semnal · vinde US500</li>
+          <li data-sc-cue="0.44 0.98 0.08 0.1"><i class="dot"></i>Știre · decizia BCE, mâine la 14:15</li>
+        </ol>
+        <div class="argument">
+          <p data-sc-cue="0 0.34 0">Zece semnale</p>
+          <p data-sc-cue="0.28 0.6">Fiecare spune altceva</p>
+          <p data-sc-cue="0.54 0.98">Și nu ai pe cine să întrebi</p>
+        </div>
+      </div>
+
+      <div class="duo__copy duo__copy--room">
+        <p class="room-note" data-sc-cue="0.66 0.99 0.12 0.06">Între timp, sala se pregătește</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · TURN · flow + reveal: the definition, and the room appears -->
+  <section class="sc-section split split--tight" data-sc-act="flow" id="despre">
+    <div class="half half--screen">
+      <div class="sc-stack" data-sc-in data-sc-stagger="60">
+        <p class="meta">con·flu·én·ță · în trading</p>
+        <h2 data-words class="display">Momentul în care mai multe semnale spun același lucru</h2>
+        <p class="body">În trading intri când semnalele se aliniază. La summit se aliniază oamenii: traderi care tranzacționează zilnic, manageri de fond, fondatori și analiști, o zi întreagă în aceeași sală.</p>
+        <p class="body">Pui întrebarea direct celui care a făcut tranzacția, primești răspunsul pe loc și pleci acasă cu oameni pe care îi poți suna.</p>
+      </div>
+    </div>
+    <div class="half half--room">
+      <figure class="photo zoomable" data-sc-reveal="left" data-sc-reveal-at="0.12 0.5">
+        <img src="assets/lounge.webp" width="1800" height="1005" loading="lazy"
+             alt="Participanți în costume, în grupuri mici la mese înalte de marmură, vorbind și râzând în pauza de cafea">
+        <figcaption>Pauza de cafea, cel mai aglomerat moment al zilei</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 4 · PROOF · flow + ripple gallery (Animation.txt): four editions -->
+  <section class="sc-section split editions-sec" data-sc-act="flow" id="editii" aria-labelledby="editii-title">
+    <div class="half half--screen">
+      <div class="sc-stack" data-sc-in data-sc-stagger="60">
+        <h2 data-words class="display" id="editii-title">Patru ediții, aceeași direcție</h2>
+        <p class="body">De la o sală privată cu 120 de traderi la sala mare din 2026. Fiecare ediție a pornit de la ce ne-au spus participanții la cea dinainte.</p>
+      </div>
+      <figure class="editions" data-sc-in>
+        <svg viewBox="0 0 520 300" role="img" aria-labelledby="ed-title ed-desc">
+          <title id="ed-title">Participanți pe ediție</title>
+          <desc id="ed-desc">Ediția I: 120. Ediția II: 340. Ediția III: 480. Ediția IV: 650. 2027: în formare. Cifre demonstrative.</desc>
+          <g class="ed-grid">
+            <line x1="44" x2="512" y1="260" y2="260"/><line x1="44" x2="512" y1="200" y2="200"/>
+            <line x1="44" x2="512" y1="140" y2="140"/><line x1="44" x2="512" y1="80" y2="80"/>
+            <line x1="44" x2="512" y1="20" y2="20"/>
+          </g>
+          <g class="ed-axis">
+            <text x="36" y="264">0</text><text x="36" y="204">200</text><text x="36" y="144">400</text>
+            <text x="36" y="84">600</text><text x="36" y="24">800</text>
+          </g>
+          <!-- y = 260 - n * 0.3 -->
+          <g class="ed-c" style="--i:0"><line x1="90" x2="90" y1="214" y2="260"/><rect x="74" y="224" width="32" height="36"/><text x="90" y="284">Ed. I</text><text class="v" data-count="120" x="90" y="204">120</text></g>
+          <g class="ed-c" style="--i:1"><line x1="180" x2="180" y1="146" y2="230"/><rect x="164" y="158" width="32" height="66"/><text x="180" y="284">Ed. II</text><text class="v" data-count="340" x="180" y="136">340</text></g>
+          <g class="ed-c" style="--i:2"><line x1="270" x2="270" y1="104" y2="166"/><rect x="254" y="116" width="32" height="42"/><text x="270" y="284">Ed. III</text><text class="v" data-count="480" x="270" y="94">480</text></g>
+          <g class="ed-c" style="--i:3"><line x1="360" x2="360" y1="52" y2="124"/><rect x="344" y="65" width="32" height="51"/><text x="360" y="284">Ed. IV</text><text class="v" data-count="650" x="360" y="42">650</text></g>
+          <g class="ed-c ed-c--live" style="--i:4"><rect x="434" y="26" width="32" height="39"/><text x="450" y="284">2027</text><text class="v" x="450" y="16">?</text></g>
+        </svg>
+        <figcaption>Cifre demonstrative, proiect de practică</figcaption>
+      </figure>
+      <ol class="timeline" data-sc-in data-sc-stagger="70">
+        <li><span class="tl-when">Ed. I · octombrie 2024</span><b>Un cerc privat</b><span>O singură sală, un speaker și 120 de traderi. Întrebările au ținut până aproape de miezul nopții.</span></li>
+        <li><span class="tl-when">Ed. II · martie 2025</span><b>Primul panel</b><span>340 de participanți într-un hotel din centru. Pauza de networking a durat mai mult decât programul.</span></li>
+        <li><span class="tl-when">Ed. III · octombrie 2025</span><b>Prima transmisiune live</b><span>480 în sală, încă câteva sute online. Prima analiză tehnică făcută live pe piața zilei.</span></li>
+        <li><span class="tl-when">Ed. IV · mai 2026</span><b>Sala mare</b><span>650 de participanți și prima cină privată cu speakerii. Cele 30 de locuri s-au ocupat în prima săptămână.</span></li>
+      </ol>
+    </div>
+    <div class="half half--room">
+      <div class="ripple-stick">
+        <div class="ripple-host" id="ripple-editions"></div>
+        <p class="fine">Atinge imaginea: ediția următoare apare din punctul atins</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · TURN · flow + warp ring (Warp.txt): what 2027 changes -->
+  <section class="sc-section split nou" data-sc-act="flow" id="nou" aria-labelledby="nou-title">
+    <div class="half half--screen">
+      <div class="sc-stack" data-sc-in data-sc-stagger="60">
+        <h2 data-words class="display" id="nou-title">Ce schimbăm în 2027</h2>
+        <p class="body">Am citit fiecare formular de feedback de la ediția IV. Lista de mai jos e ce ne-ați cerut cel mai des și ce facem cu asta.</p>
+      </div>
+      <ol class="changes" data-sc-in data-sc-stagger="60">
+        <li><span class="ch-was">Ați spus</span><span class="ch-q">Prea puțin timp pentru întrebări</span><span class="ch-now">2027</span><span class="ch-a">15 minute de întrebări după fiecare sesiune, din sală și din stream</span></li>
+        <li><span class="ch-was">Ați spus</span><span class="ch-q">Networking-ul a fost la întâmplare</span><span class="ch-now">2027</span><span class="ch-a">Trei ore de networking pe mese tematice, cu potrivire după stilul de trading trimisă cu o zi înainte</span></li>
+        <li><span class="ch-was">Ați spus</span><span class="ch-q">Stream-ul avea întârziere</span><span class="ch-now">2027</span><span class="ch-a">Transmisiune cu 2 secunde întârziere și înregistrările disponibile a doua zi</span></li>
+        <li><span class="ch-was">Ați spus</span><span class="ch-q">Cina s-a epuizat în câteva zile</span><span class="ch-now">2027</span><span class="ch-a">60 de locuri la cina privată, dublu față de ediția IV</span></li>
+        <li><span class="ch-was">Ați spus</span><span class="ch-q">Coadă lungă la intrare</span><span class="ch-now">2027</span><span class="ch-a">Check-in cu cod QR pe telefon și patru puncte de acces</span></li>
+      </ol>
+    </div>
+    <div class="half half--room">
+      <div class="warp-stick">
+        <div class="warp-host" id="warp-improve"></div>
+        <p class="fine">Trage cardurile sau folosește săgețile · cifre demonstrative</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · SUBSTANCE · flow: who is on stage -->
+  <section class="sc-section split" data-sc-act="flow" id="speakeri">
+    <div class="half half--screen">
+      <div class="sc-stack speakers-intro" data-sc-in data-sc-stagger="60">
+        <h2 data-words class="display">Pe scenă, oameni care tranzacționează</h2>
+        <p class="body">Traderi, manageri de fond și fondatori care își pun banii pe propriile idei. Fiecare sesiune se încheie cu 15 minute de întrebări din sală și din stream.</p>
+        <p class="meta">Lista completă se anunță odată cu data</p>
+      </div>
+    </div>
+    <div class="half half--room">
+      <ul class="people" data-sc-in data-sc-stagger="50">
+        <li><span class="mono-av">AI</span><div><b>Andrei Ionescu</b><span>Trader intraday</span><em>Probabilități, nu predicții</em></div></li>
+        <li><span class="mono-av">IM</span><div><b>Ioana Marin</b><span>Manager de fond</span><em>Riscul ca meserie</em></div></li>
+        <li><span class="mono-av">RS</span><div><b>Radu Stoica</b><span>Fost broker instituțional, Londra</span><em>Cum se mișcă banii mari</em></div></li>
+        <li><span class="mono-av">ED</span><div><b>Elena Dobre</b><span>Analist cantitativ</span><em>Date, nu opinii</em></div></li>
+        <li><span class="mono-av">MP</span><div><b>Mihai Pavel</b><span>Antreprenor și investitor</span><em>Unde îți investești timpul</em></div></li>
+        <li><span class="mono-av">CL</span><div><b>Corina Lazăr</b><span>Moderator, jurnalist financiar</span><em>Moderează ziua</em></div></li>
+      </ul>
+      <p class="fine">Speakeri fictivi, pentru exemplu</p>
+    </div>
+  </section>
+
+  <!-- 5 · THE DAY · pin, signature: the agenda as a time-and-sales tape the scroll plays -->
+  <section class="day" id="ziua" data-sc-act="pin" data-sc-span="4.2" aria-labelledby="ziua-title">
+    <div data-sc-stage class="day__stage">
+      <div class="day__tape">
+        <div class="day__head">
+          <h2 class="display display--md" id="ziua-title">Ziua, minut cu minut</h2>
+          <p class="clock" aria-hidden="true"><span class="clock__t">10:00</span><span class="clock__l">Ora în sală</span></p>
+        </div>
+        <div class="tape-wrap"><span class="tape__bar" aria-hidden="true"></span><ol class="tape">
+          <li data-t="10:00" data-room="lounge"><time>10:00</time><span>Check-in și cafea</span><em>Brățara de acces, standurile partenerilor</em></li>
+          <li data-t="11:00" data-room="stage"><time>11:00</time><span>Deschiderea</span><em>Corina Lazăr</em></li>
+          <li data-t="11:15" data-room="stage"><time>11:15</time><span>Cum se mișcă banii mari</span><em>Radu Stoica</em></li>
+          <li data-t="12:00" data-room="lounge"><time>12:00</time><span>Pauză de cafea și networking</span><em>45 de minute</em></li>
+          <li data-t="12:45" data-room="stage"><time>12:45</time><span>Probabilități, nu predicții</span><em>Andrei Ionescu</em></li>
+          <li data-t="13:30" data-room="stage"><time>13:30</time><span>Riscul ca meserie</span><em>Ioana Marin</em></li>
+          <li data-t="14:15" data-room="lounge"><time>14:15</time><span>Prânz, inclus în bilet</span><em>75 de minute</em></li>
+          <li data-t="15:30" data-room="stage"><time>15:30</time><span>Date, nu opinii</span><em>Elena Dobre</em></li>
+          <li data-t="16:15" data-room="lounge"><time>16:15</time><span>Networking structurat</span><em>Mese pe teme: forex, indici, crypto</em></li>
+          <li data-t="17:30" data-room="stage"><time>17:30</time><span>Panel: unde îți investești timpul</span><em>Mihai Pavel, Ioana Marin, Radu Stoica</em></li>
+          <li data-t="18:30" data-room="stage"><time>18:30</time><span>Analiză tehnică live pe piața zilei</span><em>Andrei Ionescu</em></li>
+          <li data-t="20:00" data-room="stage"><time>20:00</time><span>Închiderea</span><em>Corina Lazăr</em></li>
+          <li data-t="20:30" data-room="dinner"><time>20:30</time><span>Cina privată cu speakerii</span><em>Doar Fund Manager · 30 de locuri</em></li>
+        </ol></div>
+      </div>
+      <div class="day__room" aria-hidden="true">
+        <img src="assets/lounge.webp" alt="" class="is-on" data-room-img="lounge" loading="lazy">
+        <img src="assets/room-stage.webp" alt="" data-room-img="stage" loading="lazy">
+        <img src="assets/dinner.webp" alt="" data-room-img="dinner" loading="lazy">
+        <div class="day__caption"><span class="day__cap-t">10:00</span><span class="day__cap-s">Check-in și cafea</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · RANGE · flow + tilt: online on the screen side, in person on the room side -->
+  <section class="sc-section split tickets" data-sc-act="flow" id="bilete" aria-labelledby="bilete-title">
+    <h2 class="sr-only" id="bilete-title">Bilete</h2>
+    <div class="half half--screen">
+      <div class="sc-stack" data-sc-in data-sc-stagger="60">
+        <h3 data-words class="display display--md">De acasă</h3>
+        <p class="body">Aceleași sesiuni, transmise live. Pentru cine nu poate ajunge la București.</p>
+      </div>
+      <div class="book" data-sc-in>
+        <div class="book__row book__row--head"><span>Bilet</span><span>Preț</span></div>
+        <div data-spot="90 18" tabindex="0" class="book__row" data-tier="stream">
+          <span class="tier"><i class="band band--screen"></i>Stream</span>
+          <span class="px"><b data-price="stream">79</b> lei</span>
+          <span class="inc">Transmisiune live · înregistrarea completă</span>
+          <button type="button" class="add" data-add="stream" aria-label="Adaugă Stream în coș"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Adaugă</button>
+        </div>
+        <div data-spot="90 18" tabindex="0" class="book__row" data-tier="stream-vip">
+          <span class="tier"><i class="band band--screen2"></i>Stream VIP</span>
+          <span class="px"><b data-price="stream-vip">129</b> lei</span>
+          <span class="inc">Tot din Stream · slide-urile în PDF · întrebări trimise direct moderatorului</span>
+          <button type="button" class="add" data-add="stream-vip" aria-label="Adaugă Stream VIP în coș"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Adaugă</button>
+        </div>
+      </div>
+      </div>
+    </div>
+    <div class="half half--room">
+      <figure class="tiers-photo" data-sc-in>
+        <div data-sc-tilt="4" class="spot"><img src="assets/tiers.webp" width="1600" height="893" loading="lazy"
+          alt="Trei brățări de acces pe marmură neagră: argintie, safir și aurie"><span class="spot__mask" aria-hidden="true"></span></div>
+      </figure>
+      <div class="sc-stack" data-sc-in>
+        <h3 data-words class="display display--md">În sală</h3>
+      </div>
+      <div class="book" data-sc-in>
+        <div class="book__row book__row--head"><span>Bilet</span><span>Preț</span></div>
+        <div data-spot="31 56" tabindex="0" class="book__row" data-tier="trader">
+          <span class="tier"><i class="band band--silver"></i>Trader</span>
+          <span class="px"><b data-price="trader">349</b> lei</span>
+          <span class="inc">Acces o zi întreagă · cafea și prânz · networking · slide-urile în PDF</span>
+          <button type="button" class="add" data-add="trader" aria-label="Adaugă Trader în coș"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Adaugă</button>
+        </div>
+        <div data-spot="48 54" tabindex="0" class="book__row" data-tier="market-maker">
+          <span class="tier"><i class="band band--sapphire"></i>Market Maker</span>
+          <span class="px"><b data-price="market-maker">699</b> lei</span>
+          <span class="inc">Tot din Trader · loc în primele cinci rânduri · înregistrările video</span>
+          <button type="button" class="add" data-add="market-maker" aria-label="Adaugă Market Maker în coș"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Adaugă</button>
+        </div>
+        <div data-spot="64 52" tabindex="0" class="book__row book__row--top" data-tier="fund-manager">
+          <span class="tier"><i class="band band--gold"></i>Fund Manager</span>
+          <span class="px"><b data-price="fund-manager">1.990</b> lei</span>
+          <span class="inc">Tot din Market Maker · primul rând · cina privată cu speakerii<span class="seats">60 de locuri în total · maximum 2 pe comandă</span></span>
+          <button type="button" class="add" data-add="fund-manager" aria-label="Adaugă Fund Manager în coș"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Adaugă</button>
+        </div>
+      </div>
+      </div>
+      <p class="fine">Prețuri cu TVA inclus, demonstrative pentru proiect. Biletele sunt nominale și nu se rambursează. Dacă evenimentul este anulat sau mutat, alegi între rambursare integrală și transfer la ediția următoare.</p>
+      <div class="actions"><button type="button" class="btn btn--quiet" data-cart-open>Vezi coșul <span class="cart-inline" data-cart-total-inline></span></button></div>
+    </div>
+  </section>
+
+  <!-- 9 · PARTNERS · flow + warp ring (Warp.txt) -->
+  <section class="sc-section split partners" data-sc-act="flow" id="parteneri" aria-labelledby="parteneri-title">
+    <div class="half half--screen">
+      <div class="warp-stick">
+        <div class="warp-host" id="warp-partners"></div>
+        <p class="fine">Trage cardurile sau folosește săgețile · parteneri fictivi, pentru exemplu</p>
+      </div>
+    </div>
+    <div class="half half--room">
+      <div class="sc-stack" data-sc-in data-sc-stagger="60">
+        <h2 data-words class="display" id="parteneri-title">Partenerii ediției 2027</h2>
+        <p class="body">Companiile care fac posibilă o zi întreagă fără vânzare pe scenă. Partenerii au standuri în pauze, nu minute din program.</p>
+      </div>
+      <div class="sponsors" data-sc-in data-sc-stagger="60">
+        <div class="sp-tier">
+          <p class="sp-label">Partener principal</p>
+          <div class="sp-main"><svg class="sp-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26V6h4v8h12V6h4v20h-4v-8H10v8z"/></svg><span>Halden Capital</span></div>
+          <p class="sp-note">Administrator de active · 1,2 mld € sub administrare</p>
+        </div>
+        <div class="sp-tier">
+          <p class="sp-label">Parteneri oficiali</p>
+          <ul class="sp-row">
+            <li><svg class="sp-mark sp-mark--line" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10"/></svg><span>Orvia Markets</span><em>Broker oficial</em></li>
+            <li><svg class="sp-mark sp-mark--line" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 25 16 6l11 19z"/></svg><span>Kestrel Data</span><em>Date de piață</em></li>
+            <li><svg class="sp-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 6h4v16h12v4H8z"/></svg><span>Lumen Pay</span><em>Plăți și ticketing</em></li>
+          </ul>
+        </div>
+        <div class="sp-tier">
+          <p class="sp-label">Ospitalitate</p>
+          <ul class="sp-row sp-row--small">
+            <li><span>Marmură Coffee</span><em>Cafea</em></li>
+            <li><span>Brava Drinks</span><em>Băuturi</em></li>
+            <li><span>Atelier Nord</span><em>Catering</em></li>
+          </ul>
+        </div>
+        <a class="sp-cta" href="mailto:parteneri@example.com">Pachetele de parteneriat, pe email</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · QUIET · flow: practical answers, the silence before the peak -->
+  <section class="sc-section split info" data-sc-act="flow" id="info" aria-labelledby="info-title">
+    <div class="half half--screen">
+      <div class="sc-stack" data-sc-in>
+        <h2 data-words class="display display--md" id="info-title">Bine de știut</h2>
+        <dl class="facts">
+          <div><dt>Unde</dt><dd>București. Locația exactă se anunță odată cu data.</dd></div>
+          <div><dt>Când</dt><dd>2027, o zi întreagă, de la 10:00 la 20:30.</dd></div>
+          <div><dt>Online</dt><dd>Linkul de acces vine pe email în dimineața evenimentului. Ai nevoie doar de un browser.</dd></div>
+          <div><dt>Limba</dt><dd>Română. Termenii de specialitate rămân în engleză, cum îi folosești zilnic.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="half half--room">
+      <div class="faq" data-sc-in>
+        <details><summary>Există o vârstă minimă?</summary><p>Da, 18 ani. Minorii pot participa doar însoțiți și cu acordul scris al unui părinte.</p></details>
+        <details><summary>Pot transfera biletul altcuiva?</summary><p>Biletele sunt nominale. Un transfer se cere prin email, cu cel puțin 7 zile înainte de eveniment.</p></details>
+        <details><summary>Primesc factură pe firmă?</summary><p>Da. Completezi datele firmei la plată și primești factura pe email.</p></details>
+        <details><summary>Ce se întâmplă dacă nu mai pot veni?</summary><p>Biletele nu se rambursează. Dacă organizatorul anulează sau mută evenimentul, poți alege rambursarea integrală sau transferul la ediția următoare.</p></details>
+        <details><summary>Sesiunile sunt sfaturi de investiții?</summary><p>Nu. Conținutul este educațional, iar deciziile de tranzacționare îți aparțin.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · COMMITMENT · pin, the peak: the divider leaves, the room takes the page -->
+  <section class="close" id="rezerva" data-sc-act="pin" data-sc-span="2.4" data-split="0.04 50, 0.5 0" aria-labelledby="close-title">
+    <div data-sc-stage class="duo duo--close">
+      <div class="duo__layer duo__layer--room">
+        <picture>
+          <source media="(max-width: 860px)" srcset="assets/hall-full-m.webp">
+          <img src="assets/hall-full.webp" alt="Vedere de pe scenă spre o sală plină de oameni care aplaudă" class="duo__img close__hall" loading="lazy">
+        </picture>
+        <div class="close__scrim" aria-hidden="true"></div>
+        <div class="sweep" aria-hidden="true"></div>
+      </div>
+      <div class="duo__layer duo__layer--screen">
+        <img src="assets/screen-plate.webp" alt="" class="duo__img">
+        <div class="duo__dim" aria-hidden="true"></div>
+        <p class="close__bye" data-sc-cue="0 0.4 0">Închide terminalul</p>
+      </div>
+
+      <div class="close__inner">
+        <h2 class="display display--xl" id="close-title" data-words data-sc-cue="0.5" data-sc-rise="0">Ne vedem în sală</h2>
+        <div class="actions close__actions" data-sc-cue="0.56" data-sc-rise="0">
+          <a class="btn btn--primary" href="#bilete">Rezervă-ți locul</a>
+          <button type="button" class="btn btn--quiet" data-cart-open>Vezi coșul <span class="cart-inline" data-cart-total-inline></span></button>
+        </div>
+      </div>
+
+      <footer class="foot">
+        <span class="foot__brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo-mark"/></svg></span><span>© 2027 Confluență Summit · proiect de practică, nu un eveniment real</span>
+        <nav aria-label="Legal"><a href="#">Termeni</a><a href="#">Confidențialitate</a><a href="#">Cookies</a></nav>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<div class="cart" id="cart" aria-hidden="true">
+  <div class="cart__backdrop" data-cart-close></div>
+  <aside class="cart__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1">
+    <header class="cart__head">
+      <h2 id="cart-title">Coșul tău</h2>
+      <button type="button" class="cart__x" data-cart-close aria-label="Închide coșul"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </header>
+    <div class="cart__step" data-step="items">
+      <ul class="cart__items" aria-label="Bilete în coș"></ul>
+      <div class="cart__empty">
+        <p>Coșul e gol</p>
+        <a class="btn btn--quiet" href="#bilete" data-cart-close>Alege un bilet</a>
+      </div>
+      <div class="cart__upsell" hidden></div>
+    </div>
+    <form class="cart__step cart__form" data-step="details" hidden novalidate>
+      <p class="cart__lead">Biletele sunt nominale. Le trimitem pe adresa de email de mai jos.</p>
+      <label>Nume și prenume<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label class="cart__check"><input type="checkbox" name="terms" required><span>Am citit termenii și condițiile</span></label>
+      <p class="cart__err" aria-live="polite"></p>
+    </form>
+    <div class="cart__step cart__done" data-step="done" hidden>
+      <svg class="logo logo--lg" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <h3>Rezervare demonstrativă înregistrată</h3>
+      <p>Într-un site real, aici ar urma plata și biletele ar ajunge pe email. Nicio plată nu a fost procesată.</p>
+    </div>
+    <footer class="cart__foot">
+      <div class="cart__total"><span>Total</span><b data-cart-total>0 lei</b></div>
+      <p class="cart__vat">TVA inclus · prețuri demonstrative</p>
+      <div class="cart__actions">
+        <button type="button" class="btn btn--quiet" data-cart-back hidden>Înapoi</button>
+        <button type="button" class="btn btn--primary" data-cart-next>Continuă</button>
+      </div>
+    </footer>
+  </aside>
+</div>
+<div class="toast" role="status" aria-live="polite"><span class="toast__t"></span><button type="button" class="toast__a" data-cart-open>Vezi coșul</button></div>
+
+<script src="scrollcraft.js"></script>
+<script src="ripple.js"></script>
+<script src="warp.js"></script>
+<script src="site.js"></script>
+<script src="motion.js"></script>
+<script src="sections.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>
