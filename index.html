@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="sections.css">
 <link rel="stylesheet" href="cart.css">
+<link rel="stylesheet" href="video.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -75,8 +76,8 @@
     <div class="hero__half hero__half--room">
       <img class="plane plane--back" data-sc-parallax="-1.2" src="assets/room-stage.webp" width="2000" height="1116"
            alt="O sală de conferință plină, cu un speaker pe scenă în fața unui ecran uriaș">
+      <div class="hero__dim" aria-hidden="true"></div>
       <div class="scrim-top" aria-hidden="true"></div>
-      <img class="plane crowd" data-sc-parallax="1.1" src="assets/room-crowd-front.webp" width="2752" height="431" alt="">
     </div>
 
     <h1 class="hero__title" id="hero-title">
@@ -87,13 +88,23 @@
     <div class="hero__copy hero__copy--l">
       <p class="lede">O zi cu traderi, manageri de fond și fondatori care tranzacționează în fiecare zi. În sală, la București, sau online.</p>
       <p class="meta">Confluență Summit 2027 · București · data se anunță</p>
-    </div>
-    <div class="hero__copy hero__copy--r">
       <div class="actions">
         <a class="btn btn--primary" href="#bilete">Rezervă-ți locul</a>
         <a class="btn btn--quiet" href="#ziua">Vezi programul</a>
       </div>
     </div>
+
+    <!-- cinematic window into the event: decorative, muted, looping, no controls -->
+    <figure class="hero-video" data-sc-parallax="-0.5" aria-hidden="true">
+      <div class="hero-video__frame">
+        <video class="hero-video__media" muted loop playsinline preload="metadata" disablepictureinpicture disableremoteplayback
+               poster="images/confluenta-hero-poster.webp" width="1280" height="720">
+          <source src="videos/confluenta-hero.webm" type="video/webm">
+          <source src="videos/confluenta-hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero-video__shade"></div>
+      </div>
+    </figure>
   </section>
 
   <!-- 2 · TENSION · pin, the screen side takes over, then the room answers -->
@@ -300,7 +311,6 @@
           <button type="button" class="add" data-add="stream-vip" aria-label="Adaugă Stream VIP în coș"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Adaugă</button>
         </div>
       </div>
-      </div>
     </div>
     <div class="half half--room">
       <figure class="tiers-photo" data-sc-in>
@@ -330,7 +340,6 @@
           <span class="inc">Tot din Market Maker · primul rând · cina privată cu speakerii<span class="seats">60 de locuri în total · maximum 2 pe comandă</span></span>
           <button type="button" class="add" data-add="fund-manager" aria-label="Adaugă Fund Manager în coș"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Adaugă</button>
         </div>
-      </div>
       </div>
       <p class="fine">Prețuri cu TVA inclus, demonstrative pentru proiect. Biletele sunt nominale și nu se rambursează. Dacă evenimentul este anulat sau mutat, alegi între rambursare integrală și transfer la ediția următoare.</p>
       <div class="actions"><button type="button" class="btn btn--quiet" data-cart-open>Vezi coșul <span class="cart-inline" data-cart-total-inline></span></button></div>
@@ -481,5 +490,6 @@
 <script src="motion.js"></script>
 <script src="sections.js"></script>
 <script src="cart.js"></script>
+<script src="hero-video.js"></script>
 </body>
 </html>
